@@ -3,7 +3,6 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · eyu-droid</sub></p>
 <h1>Eyob Berhanu</h1>
 <h2>Frontend or full-stack engineer</h2>
 <p>My previous github account: eyobs-droid</p>
