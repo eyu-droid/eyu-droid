@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">📍 Addis Ababa, Ethiopia &nbsp;·&nbsp; 🌍 Working across East African and international time zones</p>
+<img src="./Assets/banner.gif" alt="Banner" width="100%" />
 
 
 ## 📌 About Me
