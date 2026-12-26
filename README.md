@@ -1,10 +1,11 @@
 <h1 align="center">Hey 👋 I'm Eyob Berhanu</h1>
 
 <p align="center">
-  <img src="./Assets/banner.gif" alt="Banner" width="100%" />font=Fira+Code&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;AI+Engineer;Indie+Game+Developer" alt="Full-Stack Developer, AI Engineer, Indie Game Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;AI+Engineer;Indie+Game+Developer" alt="Full-Stack Developer, AI Engineer, Indie Game Developer" />
 </p>
 
 <p align="center">📍 Addis Ababa, Ethiopia &nbsp;·&nbsp; 🌍 Working across East African and international time zones</p>
+<img src="./Assets/banner.gif" alt="Banner" width="100%" />
 
 
 ## 📌 About Me
