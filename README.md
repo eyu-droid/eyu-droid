@@ -1,27 +1,43 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Eyob Berhanu</h1>
+<h1 align="center">Hey 👋 I'm Eyob Berhanu</h1>
 
-<p align="center"><b>Full-Stack Developer · AI Engineer · Indie Game Developer</b><br/>📍 Addis Ababa, Ethiopia</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;AI+Engineer;Indie+Game+Developer" alt="Full-Stack Developer, AI Engineer, Indie Game Developer" />
+</p>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<p align="center">📍 Addis Ababa, Ethiopia &nbsp;·&nbsp; 🌍 Working across East African and international time zones</p>
+
 
 ## 📌 About Me
-- 💡 I build web apps, machine learning models and small games, mostly dashboards, backends and ERP-style systems.
-- 🧠 I work on AI/ML (NLP, demand prediction) and have shipped a ride-hailing demand model reaching **92% accuracy**.
-- 🎮 I develop browser games in React and experiment with Unity.
-- 🌍 I work across East African and International time zones.
+- 💡 I build web platforms, AI features and games: admin dashboards, business directories, ERP-style systems and automation pipelines.
+- 🧠 I work on applied AI/ML (NLP, voice AI, demand prediction). My ride-hailing demand model reached **92% accuracy**, and I built Bekur AI, an Amharic voice assistant.
+- 🎮 I help build React-based Telegram mini-app games (**300,000+ player interactions**) and experiment with Unity.
+- 🤝 I'm comfortable working directly with clients: gathering requirements, delivering, and supporting them afterwards.
 
 
 ## 🚀 Featured Projects
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**infoethiopia.net**](https://infoethiopia.net) | Business directory, news and jobs platform with a role-based admin dashboard (Google sign-in) and an AI news pipeline | WordPress, Elementor, AI automation |
+| [**Future Tech Addis**](https://futuretechaddis.com) | Event platform with an AI agenda builder, AI notetaker, and team and performance dashboards | React, WordPress, LLM features |
 | [**Exceed Leads Dashboard**](https://github.com/eyu-droid/Exceed-Leads-Dashboard) | Dashboard and leads management app with analytics | TypeScript, PostgreSQL |
 | [**Project Attendance System**](https://github.com/eyu-droid/New-Exceed-Project-Management-Attendance-System) | Attendance and project management system | Node.js, JavaScript |
 | [**FutureTech Dashboard**](https://github.com/eyu-droid/FutureTech-Dashboard-New) | Team management and performance dashboards for the Future Tech Addis events | React, TypeScript |
-| **GOMiDA Games** | Gomida Tap Tap and Gomida Tower Game, browser games I helped build and deploy | React |
-| **Demand Prediction Model** | Ride-hailing demand forecasting, 92% accuracy | Python, ML |
+| **GOMiDA Games** | Gomida Tap Tap and Gomida Tower Game, React-based Telegram mini-app games I helped build and deploy (300,000+ player interactions, 7K+ active users) | React, Telegram |
+| **Bekur AI** | Amharic-capable voice assistant covering price prediction, real estate analysis and booking | Python, NLP, Google TTS/STT |
+| **Demand Prediction Model** | Ride-hailing demand forecasting for drivers, 92% accuracy | Python, ML, Streamlit |
 
-> 🎮 **Play the games:** [add your live link here]
+<!-- Add this line once you have a live games link:
+> 🎮 **Play the games:** https://your-live-link
+-->
+
+
+## 🤝 What I Can Help With
+- 🌐 Business directories, websites and admin dashboards (WordPress, React, Google sign-in)
+- 🤖 AI automation: content pipelines and LLM features inside existing workflows
+- 🗣️ Voice and language AI, including Amharic
+- 📈 SEO, Google Analytics and Google Ads setup
+- 🧩 ERP requirements gathering and implementation support
 
 
 ## 🌱 Currently
@@ -29,9 +45,10 @@
 - 🏠 Building a property comparison feature for a real estate AI platform
 - ✈️ Making a data-driven Telegram quiz bot for an aviation community
 - 📚 Learning more about production ML and game development
+- 💼 Open to freelance web and AI automation projects
 
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=eyu-droid&theme=github-dark&mode=dark" alt="eyu-droid's GitHub Stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=eyu-droid&theme=nightowl&hide_border=true&cache_seconds=86400" alt="eyu-droid's GitHub Streak" width="49%" />
@@ -41,10 +58,8 @@
   <img src="https://www.gitskins.com/api/section/stack?username=eyu-droid&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=eyu-droid&theme=github-dark&mode=dark" alt="eyu-droid's Activity Graph" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=eyu-droid&theme=github-dark&mode=dark" alt="eyu-droid's Activity Graph" width="100%" />
 </p>
-
-
 
 
 ## 🛠️ Tools & Skills
@@ -157,10 +172,14 @@
 </p>
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:berhanueyob06@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://t.me/your-handle" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<p align="center">
+  <a href="mailto:berhanueyob06@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" style="margin: 0 8px;"/></a>
+  <!-- Add these back when the links are real:
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/></a>
+  <a href="https://t.me/YOUR-HANDLE" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram" width="40" height="40" style="margin: 0 8px;"/></a>
+  <a href="https://www.upwork.com/freelancers/YOUR-ID" target="_blank"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+  <a href="https://www.fiverr.com/YOUR-USERNAME" target="_blank"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
+  -->
+</p>
 
 <p align="center"><i>Always learning, always shipping. If you're building something interesting in Ethiopia or East Africa, contact me. 👋</i></p>
-
-<div align="center">
-  <!---->
-</div>
